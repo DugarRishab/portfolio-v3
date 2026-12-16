@@ -14,6 +14,7 @@ import ProductVisualTest from "./pages/ProductVisualTest";
 import ServiceDetail from "./pages/ServiceDetail";
 import WorkExperiencePage from "./pages/WorkExperiencePage";
 import WorkExperienceDetailPage from "./pages/WorkExperienceDetailPage";
+import Resume from "./pages/Resume";
 import { caseStudiesData, servicesData, workexData } from "./utils/data";
 
 const AppContent = () => {
@@ -59,6 +60,7 @@ export const routes: RouteRecord[] = [
 			{ path: 'about', element: <About /> },
 			{ path: 'work', element: <Work /> },
 			{ path: 'work-experience', element: <WorkExperiencePage /> },
+			{ path: 'resume', element: <Resume /> },
 			{
 				path: 'workex/:id',
 				element: <WorkExperienceDetailPage />,

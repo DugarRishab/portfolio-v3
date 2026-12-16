@@ -106,7 +106,7 @@ const Navbar: React.FC = () => {
 				</ul>
 
 				<a
-					href="/resume.pdf"
+					href="/resume"
 					target="_blank"
 					rel="noopener noreferrer"
 					className="px-4 py-2 text-sm font-medium border border-white/20 rounded-full hover:border-purple-500 hover:bg-purple-500/10 transition-all duration-300 flex items-center gap-2"
