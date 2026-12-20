@@ -15,9 +15,9 @@ const personSchema = {
 	"@type": "Person",
 	name: "Rishab Dugar",
 	url: SITE_URL,
-	jobTitle: "Full-Stack Engineer & Designer",
+	jobTitle: "AI Engineer",
 	description:
-		"Full-stack engineer and designer building scalable systems, AI-powered tools, and beautiful digital experiences.",
+		"AI engineer building intelligent automation systems, agent-based architectures, and scalable backend infrastructure.",
 	knowsAbout: [
 		"Full-Stack Development",
 		"AI-Powered Tools",
@@ -42,8 +42,8 @@ const Home: React.FC = () => {
 	return (
 		<div className="relative">
 			<SiteHead
-				title="Rishab Dugar — Full-Stack Engineer & Designer"
-				description="Full-stack engineer and designer building scalable systems, AI-powered tools, workflow automation, and beautiful digital experiences. View services, projects, and case studies."
+				title="Rishab Dugar — AI Engineer"
+				description="AI engineer building intelligent automation systems, agent-based architectures, and scalable backend infrastructure. View services, projects, and case studies."
 				path="/"
 				jsonLd={[personSchema, websiteSchema]}
 			/>

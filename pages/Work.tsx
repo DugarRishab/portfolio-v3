@@ -10,7 +10,7 @@ const Work: React.FC = () => {
     <div className="pt-24 min-h-screen relative overflow-x-hidden">
       <SiteHead
         title="Work & Projects — Rishab Dugar"
-        description="Selected projects and work by Rishab Dugar: full-stack applications, AI-powered tools, and scalable systems."
+        description="Selected projects and work by Rishab Dugar: AI-driven systems, automation platforms, and scalable backend infrastructure."
         path="/work"
       />
       <WorkHeaderSection />

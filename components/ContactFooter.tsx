@@ -182,7 +182,7 @@ const ContactFooter: React.FC<{ decorativeOnly?: boolean }> = ({
 						</span>
 						<span className="text-gray-600">•</span>
 						<span className="text-gray-500 text-sm">
-							Full-Stack Engineer
+							AI Engineer
 						</span>
 					</div>
 					<div className="text-xs text-gray-600">

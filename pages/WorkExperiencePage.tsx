@@ -14,7 +14,7 @@ const WorkExperiencePage: React.FC = () => {
 		<div className="pt-32 min-h-screen relative overflow-x-hidden">
 			<SiteHead
 				title="Work Experience — Rishab Dugar"
-				description="Professional work experience of Rishab Dugar: full-stack engineering roles, projects delivered, and impact."
+				description="Professional work experience of Rishab Dugar: AI and automation engineering roles, projects delivered, and impact."
 				path="/work-experience"
 			/>
 			{/* Header Section */}
