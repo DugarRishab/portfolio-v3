@@ -15,8 +15,8 @@ const About: React.FC = () => {
   return (
     <div className="pt-24 min-h-screen relative">
       <SiteHead
-        title="About Rishab Dugar — Full-Stack Engineer & Designer"
-        description="Learn about Rishab Dugar: full-stack engineer and designer, career timeline, skills, research interests, and the services offered."
+        title="About Rishab Dugar — AI Engineer"
+        description="Learn about Rishab Dugar: AI engineer building intelligent automation systems, career timeline, skills, research interests, and the services offered."
         path="/about"
       />
       <Crystal
